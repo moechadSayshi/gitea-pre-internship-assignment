@@ -109,3 +109,5 @@ After completing the initial configuration, the Gitea dashboard is displayed:
 ![Gitea Dashboard](screenshots/gitea-dashboard.png)
 
 A video demonstration of the local setup and verification is available here: [Loom Demonstration](https://www.loom.com/share/866ee6efe30f4583ae7c171a5cc52ca0)
+
+thank you
